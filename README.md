@@ -155,22 +155,26 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0112-path-sum) |
+| [0404-sum-of-left-leaves](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0112-path-sum) |
+| [0404-sum-of-left-leaves](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0404-sum-of-left-leaves) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0112-path-sum) |
+| [0404-sum-of-left-leaves](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0112-path-sum) |
+| [0404-sum-of-left-leaves](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0404-sum-of-left-leaves) |
 <!---LeetCode Topics End-->
