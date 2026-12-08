@@ -152,6 +152,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 ## Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0112-path-sum) |
@@ -159,6 +160,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 ## Depth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0112-path-sum) |
@@ -166,6 +168,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 ## Breadth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0112-path-sum) |
@@ -173,6 +176,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 ## Binary Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0112-path-sum) |
