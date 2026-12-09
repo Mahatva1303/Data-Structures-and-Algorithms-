@@ -17,6 +17,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0704-binary-search) |
+| [0860-lemonade-change](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0860-lemonade-change) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -137,6 +138,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0860-lemonade-change) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Divide and Conquer
 |  |
