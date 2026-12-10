@@ -9,6 +9,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0001-two-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -196,6 +197,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0027-remove-element) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 ## Quicksort
