@@ -1,7 +1,7 @@
 class Solution {
     public int maxArea(int[] height) {
         int tempmax = 0;
-        for(int i = 0;i < height.length;i++){
+        for(int i = 0;i < height.length - 1;i++){
 
                 if(height[i] * (height.length - 1 - i) <= tempmax){
                 continue;
