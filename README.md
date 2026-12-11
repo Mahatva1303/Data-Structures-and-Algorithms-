@@ -49,6 +49,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0231-power-of-two](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0628-maximum-product-of-three-numbers) |
 | [1154-day-of-the-year](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1154-day-of-the-year) |
@@ -89,6 +90,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | ------- |
 | [0136-single-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0461-hamming-distance) |
 ## Sorting
@@ -136,6 +138,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0050-powx-n](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0342-power-of-four) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
