@@ -10,6 +10,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0004-median-of-two-sorted-arrays](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0027-remove-element) |
+| [0045-jump-game-ii](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0066-plus-one) |
@@ -126,6 +127,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0070-climbing-stairs) |
@@ -149,6 +151,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0860-lemonade-change) |
