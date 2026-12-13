@@ -14,6 +14,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0053-maximum-subarray](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
@@ -98,6 +99,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0414-third-maximum-number) |
@@ -207,14 +209,20 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | ------- |
 | [0011-container-with-most-water](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
