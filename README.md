@@ -20,6 +20,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0628-maximum-product-of-three-numbers) |
@@ -39,6 +40,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0013-roman-to-integer](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0389-find-the-difference) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -105,6 +107,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0016-3sum-closest](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
