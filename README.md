@@ -54,6 +54,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0066-plus-one](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0263-ugly-number) |
@@ -81,6 +82,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0013-roman-to-integer](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0058-length-of-last-word) |
+| [0171-excel-sheet-column-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0389-find-the-difference) |
 | [0434-number-of-segments-in-a-string](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0434-number-of-segments-in-a-string) |
