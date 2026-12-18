@@ -17,6 +17,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0055-jump-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
@@ -112,6 +113,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | ------- |
 | [0016-3sum-closest](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0242-valid-anagram) |
@@ -227,6 +229,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0016-3sum-closest](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0977-squares-of-a-sorted-array) |
