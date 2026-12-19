@@ -31,6 +31,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -94,6 +95,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0657-robot-return-to-origin](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0709-to-lower-case) |
 | [1154-day-of-the-year](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1154-day-of-the-year) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3498-reverse-degree-of-a-string) |
 ## Stack
@@ -233,6 +235,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Quicksort
 |  |
 | ------- |
