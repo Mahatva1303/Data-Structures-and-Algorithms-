@@ -33,6 +33,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2104-sum-of-subarray-ranges) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Hash Table
@@ -102,6 +103,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0020-valid-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2104-sum-of-subarray-ranges) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -249,4 +251,8 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
