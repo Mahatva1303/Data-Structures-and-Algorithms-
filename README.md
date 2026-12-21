@@ -19,6 +19,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
@@ -42,6 +43,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | ------- |
 | [0001-two-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0013-roman-to-integer) |
+| [0128-longest-consecutive-sequence](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
@@ -260,4 +262,8 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0238-product-of-array-except-self) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
