@@ -22,6 +22,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0136-single-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0238-product-of-array-except-self) |
 | [0414-third-maximum-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0628-maximum-product-of-three-numbers) |
@@ -255,4 +256,8 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2104-sum-of-subarray-ranges) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
