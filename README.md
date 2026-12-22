@@ -54,6 +54,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0050-powx-n) |
