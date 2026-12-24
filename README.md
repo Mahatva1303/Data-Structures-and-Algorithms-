@@ -72,6 +72,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0342-power-of-four](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0628-maximum-product-of-three-numbers) |
+| [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
 | [1154-day-of-the-year](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1154-day-of-the-year) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
@@ -164,6 +165,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0055-jump-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
 ## Memoization
 |  |
 | ------- |
@@ -294,6 +296,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | ------- |
 | [0292-nim-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -302,6 +305,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -310,4 +314,5 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
