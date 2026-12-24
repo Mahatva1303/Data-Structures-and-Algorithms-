@@ -74,6 +74,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0628-maximum-product-of-three-numbers) |
 | [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
 | [1154-day-of-the-year](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1154-day-of-the-year) |
+| [1227-airplane-seat-assignment-probability](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1227-airplane-seat-assignment-probability) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -166,6 +167,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0070-climbing-stairs](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
+| [1227-airplane-seat-assignment-probability](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1227-airplane-seat-assignment-probability) |
 ## Memoization
 |  |
 | ------- |
@@ -297,6 +299,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0292-nim-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
+| [1227-airplane-seat-assignment-probability](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1227-airplane-seat-assignment-probability) |
 ## Minimax
 |  |
 | ------- |
@@ -315,4 +318,8 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | ------- |
 | [0292-nim-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1025-divisor-game) |
+## Probability and Statistics
+|  |
+| ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1227-airplane-seat-assignment-probability) |
 <!---LeetCode Topics End-->
