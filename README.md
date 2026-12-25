@@ -21,6 +21,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0238-product-of-array-except-self) |
@@ -154,6 +155,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0004-median-of-two-sorted-arrays](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0367-valid-perfect-square](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0704-binary-search) |
 ## Number Theory
@@ -251,6 +253,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
