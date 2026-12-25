@@ -99,6 +99,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0168-excel-sheet-column-title](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0389-find-the-difference) |
 | [0434-number-of-segments-in-a-string](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0434-number-of-segments-in-a-string) |
 | [0482-license-key-formatting](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0482-license-key-formatting) |
@@ -251,6 +252,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0075-sort-colors](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
+| [0344-reverse-string](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0977-squares-of-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
