@@ -28,6 +28,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0414-third-maximum-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0860-lemonade-change) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0977-squares-of-a-sorted-array) |
@@ -330,4 +331,8 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [1227-airplane-seat-assignment-probability](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1227-airplane-seat-assignment-probability) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
