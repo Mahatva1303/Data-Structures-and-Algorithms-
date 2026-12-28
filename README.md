@@ -158,6 +158,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0069-sqrtx](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0367-valid-perfect-square](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0704-binary-search) |
 ## Number Theory
 |  |
@@ -335,4 +336,8 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0643-maximum-average-subarray-i) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
