@@ -24,6 +24,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0238-product-of-array-except-self) |
 | [0414-third-maximum-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0455-assign-cookies) |
@@ -50,6 +51,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0389-find-the-difference) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -335,6 +337,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0643-maximum-average-subarray-i) |
 ## Interactive
 |  |
