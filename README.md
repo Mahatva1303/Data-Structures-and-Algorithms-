@@ -39,6 +39,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2104-sum-of-subarray-ranges) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -54,6 +55,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0219-contains-duplicate-ii](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0389-find-the-difference) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Math
@@ -112,6 +114,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 | [0709-to-lower-case](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0709-to-lower-case) |
 | [1154-day-of-the-year](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1154-day-of-the-year) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/3498-reverse-degree-of-a-string) |
 ## Stack
@@ -212,6 +215,7 @@ This repository contains my Data Structures and Algorithms solutions from LeetCo
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mahatva1303/Data-Structures-and-Algorithms-/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
